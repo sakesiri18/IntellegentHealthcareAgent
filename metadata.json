@@ -1,0 +1,6 @@
+{
+  "name": "MediAdmin AI",
+  "description": "Intelligent healthcare administrative assistant for patient registration, appointment scheduling, reminders, insurance collection, billing guidance, and human-verified document processing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
